@@ -44,8 +44,8 @@ async function TotalDeConteudos() {
 
   return (
     <>
-      <strong>{total.toLocaleString("pt-BR")}</strong> conteúdos já publicados no
-      TabNews
+      <strong>{total.toLocaleString("pt-BR")}</strong> conteúdos já publicados
+      no TabNews
     </>
   );
 }

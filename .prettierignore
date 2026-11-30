@@ -1,0 +1,4 @@
+# Skills de agentes instaladas de terceiros (gerenciadas pelo skills-lock.json)
+.agents
+.claude/skills
+skills-lock.json
